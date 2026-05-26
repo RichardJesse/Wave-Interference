@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wave Interference — Graphics Pipeline Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+
+    <header>
+      <h1>Wave Interference Simulator</h1>
+      <p class="subtitle">HTML5 Canvas &nbsp;·&nbsp; Graphics Pipeline Demonstration</p>
+    </header>
+
+    <div id="pipeline-bar">
+      <div class="p-stage" id="p-app">
+        <span class="p-num">1</span>
+        <span class="p-title">Application</span>
+        <span class="p-sub">Input · State · Loop</span>
+      </div>
+      <span class="p-arrow">▶</span>
+      <div class="p-stage" id="p-geo">
+        <span class="p-num">2</span>
+        <span class="p-title">Geometry</span>
+        <span class="p-sub">Wave Equations · Distance</span>
+      </div>
+      <span class="p-arrow">▶</span>
+      <div class="p-stage" id="p-raster">
+        <span class="p-num">3</span>
+        <span class="p-title">Rasterization</span>
+        <span class="p-sub">Per-Pixel · ImageData</span>
+      </div>
+    </div>
+
+    <canvas id="canvas"></canvas>
+
+    <div id="controls">
+      <div class="ctrl-row">
+        <label class="ctrl-label">
+          Wavelength
+          <input type="range" id="wavelengthSlider" min="30" max="150" step="5" value="80">
+          <span id="wavelengthValue">80 px</span>
+        </label>
+        <label class="ctrl-label">
+          Frequency
+          <input type="range" id="freqSlider" min="0.2" max="4" step="0.1" value="1.2">
+          <span id="freqValue">1.2 Hz</span>
+        </label>
+        <label class="ctrl-label">
+          Phase Offset
+          <input type="range" id="phaseSlider" min="0" max="360" step="5" value="0">
+          <span id="phaseValue">0°</span>
+        </label>
+      </div>
+      <div class="ctrl-row">
+        <button id="pauseBtn">Pause</button>
+        <button id="resetBtn">Reset Emitters</button>
+      </div>
+    </div>
+
+    <div id="legend">
+      <span class="legend-item"><span class="dot dot-cyan"></span>Constructive (+)</span>
+      <span class="legend-divider">·</span>
+      <span class="legend-item"><span class="dot dot-dark"></span>Destructive (0)</span>
+      <span class="legend-divider">·</span>
+      <span class="legend-item"><span class="dot dot-magenta"></span>Constructive (−)</span>
+    </div>
+
+    <div id="info-panel">
+      <p id="info-text">Drag either emitter to reshape the pattern &nbsp;|&nbsp; Use sliders to change wave properties</p>
+    </div>
+
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
