@@ -35,40 +35,6 @@ h1 {
   margin-top: 5px;
 }
 
-#pipeline-bar {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-
-@keyframes stagePulse {
-  0%, 78%, 100% { border-color: #14143a; background: #07071c; box-shadow: none; }
-  18%, 62%      { border-color: #2244cc; background: #0c0c28; box-shadow: 0 0 16px rgba(30, 80, 255, 0.45); }
-}
-
-.p-stage {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 8px 16px;
-  border: 1px solid #14143a;
-  border-radius: 6px;
-  background: #07071c;
-  min-width: 120px;
-}
-
-#p-app    { animation: stagePulse 3s ease-in-out infinite 0.0s; }
-#p-geo    { animation: stagePulse 3s ease-in-out infinite 1.0s; }
-#p-raster { animation: stagePulse 3s ease-in-out infinite 2.0s; }
-
-.p-num   { font-size: 1.0rem; font-weight: bold; color: #3355ff; }
-.p-title { font-size: 0.80rem; color: #8899dd; margin-top: 3px; }
-.p-sub   { font-size: 0.64rem; color: #3a4466; margin-top: 2px; }
-
-.p-arrow { color: #1e2244; font-size: 1.0rem; }
-
 canvas {
   display: block;
   border-radius: 6px;
